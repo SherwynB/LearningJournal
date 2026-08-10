@@ -1,0 +1,423 @@
+[
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/Hancitor%201.pdf",
+    "title": "Hancitor",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/hancitor"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/DBATLoader.pdf",
+    "title": "DBATLoader",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/dbatloader"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/AsyncRAT.pdf",
+    "title": "AsyncRAT",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/asyncrat"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/BuerLoader.pdf",
+    "title": "BuerLoader",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/buerloader"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/Snake%20Keylogger.pdf",
+    "title": "Snake Keylogger",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/snake-keylogger"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/Emotet.pdf",
+    "title": "Emotet",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/emotet"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/VJW0rm.pdf",
+    "title": "VJW0rm",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/vjworm"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/tgToxic.pdf",
+    "title": "tgToxic",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/tgtoxic"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/PrincessLocker%201%20Unpacking.pdf",
+    "title": "PrincessLocker",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/princesslocker"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/LummaC%2CRhadamanthys%20WIP.pdf",
+    "title": "LummaC + Rhadamanthys",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/lummac-rhadamanthys"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/Maldoc.pdf",
+    "title": "Malicious document",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/malicious-document"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/DarkCloud.pdf",
+    "title": "DarkCloud",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/darkcloud"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/PurelogStealer.pdf",
+    "title": "PurelogStealer",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/purelogstealer"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/Gen.Trojan.pdf",
+    "title": "Gen.Trojan",
+    "contentType": "PDF",
+    "category": "Malware analysis",
+    "sectionId": "malware-analysis",
+    "internalUrl": "/research/gen-trojan"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/Real%20Malware",
+    "title": "Real malware study",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/rsrc_embed",
+    "title": ".rsrc embedding",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/simpleBase64",
+    "title": "Base64-encoded payload",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/DLL_Injection",
+    "title": "DLL injection",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/AES",
+    "title": "AES",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/CodeCaveTrojan",
+    "title": "Code cave trojans",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/functionObfuscation",
+    "title": "Function obfuscation",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/ProcessInjection",
+    "title": "Process injection",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalDev/Pranktest.html",
+    "title": "Prankware test",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/ShellcodeRunnerTemplate",
+    "title": "Shellcode template",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/XOR",
+    "title": "XOR",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/Simple%20Shellcode",
+    "title": "Simple shellcode",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/MapViewCodeInjection",
+    "title": "MapView code injection",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/tree/main/Folder%20of%20Files/MalDev/MacroLoader",
+    "title": "MacroLoader",
+    "contentType": "Source",
+    "category": "Malware development",
+    "sectionId": "malware-development"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/PhishInternals/Phish%20onEvent%20Evasion.pdf",
+    "title": "OnEvent evasion",
+    "contentType": "PDF",
+    "category": "Phishing analysis",
+    "sectionId": "phishing-analysis",
+    "internalUrl": "/research/onevent-evasion"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/PhishInternals/Dropbox%20Phishers.pdf",
+    "title": "Dropbox phishers",
+    "contentType": "PDF",
+    "category": "Phishing analysis",
+    "sectionId": "phishing-analysis",
+    "internalUrl": "/research/dropbox-phishers"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/PhishInternals/Agent%20Tesla%20Phish.pdf",
+    "title": "Agent Tesla phish",
+    "contentType": "PDF",
+    "category": "Phishing analysis",
+    "sectionId": "phishing-analysis",
+    "internalUrl": "/research/agent-tesla-phish"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/PhishInternals/Decoding%20Tycoon2FA.pdf",
+    "title": "Tycoon2FA",
+    "contentType": "PDF",
+    "category": "Phishing analysis",
+    "sectionId": "phishing-analysis",
+    "internalUrl": "/research/tycoon2fa"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/PhishInternals/FileFix.pdf",
+    "title": "FileFix",
+    "contentType": "PDF",
+    "category": "Phishing analysis",
+    "sectionId": "phishing-analysis",
+    "internalUrl": "/research/filefix"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Configuration%20Extractors/Config_Extractor.py",
+    "title": "My first extractor",
+    "contentType": "Source",
+    "category": "Config extractors",
+    "sectionId": "config-extractors",
+    "internalUrl": "/tools/first-pe-extractor"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Configuration%20Extractors/b64Extractor.py",
+    "title": "Base64 extractor",
+    "contentType": "Source",
+    "category": "Config extractors",
+    "sectionId": "config-extractors",
+    "internalUrl": "/tools/base64-pe-extractor"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Configuration%20Extractors/VJW0rm",
+    "title": "VJW0rm",
+    "contentType": "Source",
+    "category": "Config extractors",
+    "sectionId": "config-extractors",
+    "internalUrl": "/tools/vjworm-extractor"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Configuration%20Extractors/Tycoon2FA",
+    "title": "Tycoon2FA",
+    "contentType": "Source",
+    "category": "Config extractors",
+    "sectionId": "config-extractors",
+    "internalUrl": "/tools/tycoon2fa-extractor"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Configuration%20Extractors/PurelogStealer",
+    "title": "PurelogStealer decryptor",
+    "contentType": "Source",
+    "category": "Config extractors",
+    "sectionId": "config-extractors",
+    "internalUrl": "/tools/purelogstealer-decryptor"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/blob/main/Yara/FormBookYara.yar",
+    "title": "FormBook",
+    "contentType": "Rule",
+    "category": "YARA rules",
+    "sectionId": "yara-rules"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/blob/main/Yara/Strela.yar",
+    "title": "StrelaLoader",
+    "contentType": "Rule",
+    "category": "YARA rules",
+    "sectionId": "yara-rules"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/blob/main/Yara/FormbookSteganography2025.yar",
+    "title": "FormBook steganography",
+    "contentType": "Rule",
+    "category": "YARA rules",
+    "sectionId": "yara-rules"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/blob/main/Yara/SVG_HTML.yar",
+    "title": "SVG HTML smuggling",
+    "contentType": "Rule",
+    "category": "YARA rules",
+    "sectionId": "yara-rules"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/blob/main/Yara/PurelogStealer.yar",
+    "title": "PurelogStealer",
+    "contentType": "Rule",
+    "category": "YARA rules",
+    "sectionId": "yara-rules"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/CheckResponse",
+    "title": "HTTP response checker",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/http-response-checker"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/FindJS",
+    "title": "Find JavaScript",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/find-javascript"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/HeaderAnalyzer",
+    "title": "Email header analyzer",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/email-header-analyzer"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/LummaHuntTest",
+    "title": "Lumma hunting test",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/lumma-hunting-test"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/PullHTML",
+    "title": "HTML puller",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/html-puller"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/QR%20Scanner",
+    "title": "QR scanner",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/qr-scanner"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/Safelinks%20Decoder",
+    "title": "Safe Links decoder",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/safe-links-decoder"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/TG_Forwarder",
+    "title": "Telegram forwarder",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/telegram-forwarder"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/GetJS",
+    "title": "GetJS",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/getjs"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/URLHausGraph",
+    "title": "URLhaus infrastructure graph",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/urlhaus-infrastructure-graph"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/CTIReporter",
+    "title": "CTIReporter",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/cti-reporter"
+  },
+  {
+    "sourceUrl": "https://github.com/SherwynB/RepoForTools/tree/main/Tools/IntelSummarizer",
+    "title": "IntelSummarizer",
+    "contentType": "Source",
+    "category": "Scripts and tools",
+    "sectionId": "security-tools",
+    "internalUrl": "/tools/intel-summarizer"
+  }
+]

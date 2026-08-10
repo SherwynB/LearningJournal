@@ -1,0 +1,2475 @@
+{
+  "hancitor": {
+    "count": 21,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-01.webp",
+            "caption": "Figure 1. Initial Scan through TrID and DiE.",
+            "alt": "Initial Scan through TrID and DiE.",
+            "width": 1481,
+            "height": 334
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-02.webp",
+            "caption": "Figure 2. Screenshot of PeStudio Findings.",
+            "alt": "Screenshot of PeStudio Findings.",
+            "width": 903,
+            "height": 412
+          },
+          {
+            "src": "/screenshots/hancitor/figure-03.webp",
+            "caption": "Figure 3. Versions Tab on PEStudio",
+            "alt": "Versions Tab on PEStudio",
+            "width": 1004,
+            "height": 416
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-04.webp",
+            "caption": "Figure 4. Virustotal Scan",
+            "alt": "Virustotal Scan",
+            "width": 1319,
+            "height": 809
+          },
+          {
+            "src": "/screenshots/hancitor/figure-05.webp",
+            "caption": "Figure 5. Breakpoints Set",
+            "alt": "Breakpoints Set",
+            "width": 860,
+            "height": 97
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-06.webp",
+            "caption": "Figure 6. First VirtualAlloc",
+            "alt": "First VirtualAlloc",
+            "width": 1800,
+            "height": 797
+          },
+          {
+            "src": "/screenshots/hancitor/figure-07.webp",
+            "caption": "Figure 7. MZ on Dump2",
+            "alt": "MZ on Dump2",
+            "width": 1520,
+            "height": 269
+          },
+          {
+            "src": "/screenshots/hancitor/figure-08.webp",
+            "caption": "Figure 8. Following through VirtualAlloc Calls.",
+            "alt": "Following through VirtualAlloc Calls.",
+            "width": 1431,
+            "height": 220
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-09.webp",
+            "caption": "Figure 9. MZ on Last VirtualAlloc Call",
+            "alt": "MZ on Last VirtualAlloc Call",
+            "width": 1800,
+            "height": 803
+          },
+          {
+            "src": "/screenshots/hancitor/figure-10.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Hancitor",
+            "width": 869,
+            "height": 600
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-11.webp",
+            "caption": "Figure 10. Dumping from Memory.",
+            "alt": "Dumping from Memory.",
+            "width": 1570,
+            "height": 582
+          },
+          {
+            "src": "/screenshots/hancitor/figure-12.webp",
+            "caption": "Figure 11. Broken IAT",
+            "alt": "Broken IAT",
+            "width": 1549,
+            "height": 649
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-13.webp",
+            "caption": "Figure 13. Fixed IAT",
+            "alt": "Fixed IAT",
+            "width": 1639,
+            "height": 611
+          },
+          {
+            "src": "/screenshots/hancitor/figure-14.webp",
+            "caption": "Figure 14. Fixed Imports Header",
+            "alt": "Fixed Imports Header",
+            "width": 1321,
+            "height": 637
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-15.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Hancitor",
+            "width": 1335,
+            "height": 769
+          },
+          {
+            "src": "/screenshots/hancitor/figure-16.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Hancitor",
+            "width": 1800,
+            "height": 763
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-17.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Hancitor",
+            "width": 534,
+            "height": 267
+          },
+          {
+            "src": "/screenshots/hancitor/figure-18.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Hancitor",
+            "width": 709,
+            "height": 167
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-19.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Hancitor",
+            "width": 687,
+            "height": 381
+          },
+          {
+            "src": "/screenshots/hancitor/figure-20.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Hancitor",
+            "width": 1544,
+            "height": 926
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "figures": [
+          {
+            "src": "/screenshots/hancitor/figure-21.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Hancitor",
+            "width": 1532,
+            "height": 905
+          }
+        ]
+      }
+    ]
+  },
+  "dbatloader": {
+    "count": 10,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/dbatloader/figure-01.webp",
+            "caption": "Figure 1. Entropy from DiE",
+            "alt": "Entropy from DiE",
+            "width": 760,
+            "height": 626
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/dbatloader/figure-02.webp",
+            "caption": "Figure 2. Suspicious Entry Point",
+            "alt": "Suspicious Entry Point",
+            "width": 1426,
+            "height": 687
+          },
+          {
+            "src": "/screenshots/dbatloader/figure-03.webp",
+            "caption": "Figure 3. Breakpoints Set",
+            "alt": "Breakpoints Set",
+            "width": 883,
+            "height": 313
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/dbatloader/figure-04.webp",
+            "caption": "Figure 4. Repeated Hits in VirtualAlloc",
+            "alt": "Repeated Hits in VirtualAlloc",
+            "width": 1127,
+            "height": 581
+          },
+          {
+            "src": "/screenshots/dbatloader/figure-05.webp",
+            "caption": "Figure 5. Breakpoint Hits",
+            "alt": "Breakpoint Hits",
+            "width": 900,
+            "height": 173
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/dbatloader/figure-06.webp",
+            "caption": "Figure 6. Allocating 4s",
+            "alt": "Allocating 4s",
+            "width": 1563,
+            "height": 354
+          },
+          {
+            "src": "/screenshots/dbatloader/figure-07.webp",
+            "caption": "Figure 7. Possible Payload",
+            "alt": "Possible Payload",
+            "width": 1229,
+            "height": 336
+          },
+          {
+            "src": "/screenshots/dbatloader/figure-08.webp",
+            "caption": "Figure 8. MZ Found",
+            "alt": "MZ Found",
+            "width": 1571,
+            "height": 352
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/dbatloader/figure-09.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DBATLoader",
+            "width": 1338,
+            "height": 451
+          },
+          {
+            "src": "/screenshots/dbatloader/figure-10.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DBATLoader",
+            "width": 978,
+            "height": 442
+          }
+        ]
+      }
+    ]
+  },
+  "asyncrat": {
+    "count": 21,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/asyncrat/figure-01.webp",
+            "caption": "Figure 1. Detect it Easy",
+            "alt": "Detect it Easy",
+            "width": 710,
+            "height": 568
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/asyncrat/figure-02.webp",
+            "caption": "Figure 2. Entropy",
+            "alt": "Entropy",
+            "width": 760,
+            "height": 626
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/asyncrat/figure-03.webp",
+            "caption": "Figure 3. Imports",
+            "alt": "Imports",
+            "width": 1280,
+            "height": 547
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-04.webp",
+            "caption": "Figure 4. Main Entry Point",
+            "alt": "Main Entry Point",
+            "width": 895,
+            "height": 551
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/asyncrat/figure-05.webp",
+            "caption": "Figure 5. Encryption Routines",
+            "alt": "Encryption Routines",
+            "width": 1011,
+            "height": 549
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-06.webp",
+            "caption": "Figure 6. Unpacking",
+            "alt": "Unpacking",
+            "width": 857,
+            "height": 153
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-07.webp",
+            "caption": "Figure 7. Debug Runtime Values",
+            "alt": "Debug Runtime Values",
+            "width": 1040,
+            "height": 115
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/asyncrat/figure-08.webp",
+            "caption": "Figure 8. MZ Header and Payload Injection",
+            "alt": "MZ Header and Payload Injection",
+            "width": 1002,
+            "height": 226
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-09.webp",
+            "caption": "Figure 9. Dumped Payloid D-i-E",
+            "alt": "Dumped Payloid D-i-E",
+            "width": 707,
+            "height": 436
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/asyncrat/figure-10.webp",
+            "caption": "Figure 10. Strings",
+            "alt": "Strings",
+            "width": 1407,
+            "height": 573
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-11.webp",
+            "caption": "Figure 11. Imports",
+            "alt": "Imports",
+            "width": 1407,
+            "height": 573
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/asyncrat/figure-12.webp",
+            "caption": "Figure 12. Stage 2 Entry Point.",
+            "alt": "Stage 2 Entry Point.",
+            "width": 1472,
+            "height": 831
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-13.webp",
+            "caption": "Figure 13-16. Shows the value of local variables after getting decrypted during runtime.",
+            "alt": "Shows the value of local variables after getting decrypted during runtime.",
+            "width": 1083,
+            "height": 193
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-14.webp",
+            "caption": "Figure 13. Strings",
+            "alt": "Strings",
+            "width": 1031,
+            "height": 150
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-15.webp",
+            "caption": "Figure 14. Mentions of XWorm",
+            "alt": "Mentions of XWorm",
+            "width": 1056,
+            "height": 167
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "figures": [
+          {
+            "src": "/screenshots/asyncrat/figure-16.webp",
+            "caption": "Figure 16. Encryption|Decryption Routine",
+            "alt": "Encryption|Decryption Routine",
+            "width": 1301,
+            "height": 366
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-17.webp",
+            "caption": "Figure 17. Download url",
+            "alt": "Download url",
+            "width": 1054,
+            "height": 113
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-18.webp",
+            "caption": "Figure 18. Log File Generation",
+            "alt": "Log File Generation",
+            "width": 1027,
+            "height": 487
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "figures": [
+          {
+            "src": "/screenshots/asyncrat/figure-19.webp",
+            "caption": "Figure 19. Thread Starts",
+            "alt": "Thread Starts",
+            "width": 1013,
+            "height": 264
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-20.webp",
+            "caption": "Figure 20. Network Connections",
+            "alt": "Network Connections",
+            "width": 706,
+            "height": 403
+          },
+          {
+            "src": "/screenshots/asyncrat/figure-21.webp",
+            "caption": "Figure 21. Powershell",
+            "alt": "Powershell",
+            "width": 1199,
+            "height": 314
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "figures": []
+      }
+    ]
+  },
+  "buerloader": {
+    "count": 12,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/buerloader/figure-01.webp",
+            "caption": "Figure 1. File Details",
+            "alt": "File Details",
+            "width": 367,
+            "height": 516
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/buerloader/figure-02.webp",
+            "caption": "Figure 2. File Details",
+            "alt": "File Details",
+            "width": 363,
+            "height": 519
+          },
+          {
+            "src": "/screenshots/buerloader/figure-03.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from BuerLoader",
+            "width": 1473,
+            "height": 527
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/buerloader/figure-04.webp",
+            "caption": "Figure 3. Detect it Easy",
+            "alt": "Detect it Easy",
+            "width": 1307,
+            "height": 187
+          },
+          {
+            "src": "/screenshots/buerloader/figure-05.webp",
+            "caption": "Figure 4. Breakpoints",
+            "alt": "Breakpoints",
+            "width": 798,
+            "height": 191
+          },
+          {
+            "src": "/screenshots/buerloader/figure-06.webp",
+            "caption": "Figure 5. Looking at the Memory Regions",
+            "alt": "Looking at the Memory Regions",
+            "width": 1090,
+            "height": 272
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/buerloader/figure-07.webp",
+            "caption": "Figure 7. Data on the Abnormal Epilogue",
+            "alt": "Data on the Abnormal Epilogue",
+            "width": 612,
+            "height": 146
+          },
+          {
+            "src": "/screenshots/buerloader/figure-08.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from BuerLoader",
+            "width": 888,
+            "height": 800
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/buerloader/figure-09.webp",
+            "caption": "Figure 8. Child Process Created.",
+            "alt": "Child Process Created.",
+            "width": 1222,
+            "height": 676
+          },
+          {
+            "src": "/screenshots/buerloader/figure-10.webp",
+            "caption": "Figure 9. Memory Regions for the Child Process.",
+            "alt": "Memory Regions for the Child Process.",
+            "width": 864,
+            "height": 93
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/buerloader/figure-11.webp",
+            "caption": "Figure 10. Powershell",
+            "alt": "Powershell",
+            "width": 1800,
+            "height": 800
+          },
+          {
+            "src": "/screenshots/buerloader/figure-12.webp",
+            "caption": "Figure 11. Fixing the IAT",
+            "alt": "Fixing the IAT",
+            "width": 1587,
+            "height": 880
+          }
+        ]
+      }
+    ]
+  },
+  "snake-keylogger": {
+    "count": 17,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-01.webp",
+            "caption": "Figure 1. File Details on PeStudio",
+            "alt": "File Details on PeStudio",
+            "width": 943,
+            "height": 539
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-02.webp",
+            "caption": "Figure 2. Entropy",
+            "alt": "Entropy",
+            "width": 749,
+            "height": 622
+          },
+          {
+            "src": "/screenshots/snake-keylogger/figure-03.webp",
+            "caption": "Figure 3. Running de4dot",
+            "alt": "Running de4dot",
+            "width": 1078,
+            "height": 299
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-04.webp",
+            "caption": "Figure 4. Bitmaps",
+            "alt": "Bitmaps",
+            "width": 1418,
+            "height": 787
+          },
+          {
+            "src": "/screenshots/snake-keylogger/figure-05.webp",
+            "caption": "Figure 5. Car Themed Strings",
+            "alt": "Car Themed Strings",
+            "width": 1413,
+            "height": 705
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-06.webp",
+            "caption": "Figure 6. Loop for Allocating Bitmap Data",
+            "alt": "Loop for Allocating Bitmap Data",
+            "width": 1091,
+            "height": 732
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-07.webp",
+            "caption": "Figure 7. Assembling the List.",
+            "alt": "Assembling the List.",
+            "width": 1148,
+            "height": 132
+          },
+          {
+            "src": "/screenshots/snake-keylogger/figure-08.webp",
+            "caption": "Figure 8. Output Window",
+            "alt": "Output Window",
+            "width": 1194,
+            "height": 123
+          },
+          {
+            "src": "/screenshots/snake-keylogger/figure-09.webp",
+            "caption": "Figure 9. GB-lesson-forms Assembly",
+            "alt": "GB-lesson-forms Assembly",
+            "width": 591,
+            "height": 430
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-10.webp",
+            "caption": "Figure 10. Obfuscated DLL",
+            "alt": "Obfuscated DLL",
+            "width": 593,
+            "height": 802
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-11.webp",
+            "caption": "Figure 11. Remington.exe",
+            "alt": "Remington.exe",
+            "width": 1343,
+            "height": 462
+          },
+          {
+            "src": "/screenshots/snake-keylogger/figure-12.webp",
+            "caption": "Figure 12. Remington Assembly Details",
+            "alt": "Remington Assembly Details",
+            "width": 1168,
+            "height": 484
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-13.webp",
+            "caption": "Figure 13. Cookie/Browser Data Stealing Functions",
+            "alt": "Cookie/Browser Data Stealing Functions",
+            "width": 1800,
+            "height": 833
+          },
+          {
+            "src": "/screenshots/snake-keylogger/figure-14.webp",
+            "caption": "Figure 14. Outlook Credential Harvesting",
+            "alt": "Outlook Credential Harvesting",
+            "width": 1230,
+            "height": 554
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-15.webp",
+            "caption": "Figure 15. Inverted Strings looking for Opera Data",
+            "alt": "Inverted Strings looking for Opera Data",
+            "width": 1151,
+            "height": 514
+          },
+          {
+            "src": "/screenshots/snake-keylogger/figure-16.webp",
+            "caption": "Figure 16. Browser Credit Card Stealer",
+            "alt": "Browser Credit Card Stealer",
+            "width": 1273,
+            "height": 565
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "figures": [
+          {
+            "src": "/screenshots/snake-keylogger/figure-17.webp",
+            "caption": "Figure 17. Telegram Exfiltration",
+            "alt": "Telegram Exfiltration",
+            "width": 1289,
+            "height": 529
+          }
+        ]
+      }
+    ]
+  },
+  "emotet": {
+    "count": 11,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/emotet/figure-01.webp",
+            "caption": "Figure 1. Detect it Easy",
+            "alt": "Detect it Easy",
+            "width": 711,
+            "height": 426
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/emotet/figure-02.webp",
+            "caption": "Figure 2. Flagged Strings",
+            "alt": "Flagged Strings",
+            "width": 1117,
+            "height": 617
+          },
+          {
+            "src": "/screenshots/emotet/figure-03.webp",
+            "caption": "Figure 3. Breakpoints",
+            "alt": "Breakpoints",
+            "width": 894,
+            "height": 167
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/emotet/figure-04.webp",
+            "caption": "Figure 4. MZ Header on Virtual Alloc",
+            "alt": "MZ Header on Virtual Alloc",
+            "width": 598,
+            "height": 301
+          },
+          {
+            "src": "/screenshots/emotet/figure-05.webp",
+            "caption": "Figure 5. Unmapping and Repairing IAT",
+            "alt": "Unmapping and Repairing IAT",
+            "width": 1558,
+            "height": 860
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/emotet/figure-06.webp",
+            "caption": "Figure 6. File Creation",
+            "alt": "File Creation",
+            "width": 1800,
+            "height": 816
+          },
+          {
+            "src": "/screenshots/emotet/figure-07.webp",
+            "caption": "Figure 7. Hash",
+            "alt": "Hash",
+            "width": 732,
+            "height": 473
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/emotet/figure-08.webp",
+            "caption": "Figure 8. Different Subfolder and File Name",
+            "alt": "Different Subfolder and File Name",
+            "width": 844,
+            "height": 489
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/emotet/figure-09.webp",
+            "caption": "Figure 9. New Service Created",
+            "alt": "New Service Created",
+            "width": 770,
+            "height": 576
+          },
+          {
+            "src": "/screenshots/emotet/figure-10.webp",
+            "caption": "Figure 10. Launching Newly Made Files",
+            "alt": "Launching Newly Made Files",
+            "width": 1552,
+            "height": 504
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/emotet/figure-11.webp",
+            "caption": "Figure 11. Registry Key",
+            "alt": "Registry Key",
+            "width": 1535,
+            "height": 661
+          }
+        ]
+      }
+    ]
+  },
+  "vjworm": {
+    "count": 5,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/vjworm/figure-01.webp",
+            "caption": "Figure 1. CyberChef to Beautify",
+            "alt": "CyberChef to Beautify",
+            "width": 1800,
+            "height": 734
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/vjworm/figure-02.webp",
+            "caption": "Figure 2. Output of Deobfuscated JavaScript.",
+            "alt": "Output of Deobfuscated JavaScript.",
+            "width": 488,
+            "height": 247
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/vjworm/figure-03.webp",
+            "caption": "Figure 3. Obfuscated VBS",
+            "alt": "Obfuscated VBS",
+            "width": 832,
+            "height": 61
+          },
+          {
+            "src": "/screenshots/vjworm/figure-04.webp",
+            "caption": "Figure 4. Replacing Strings",
+            "alt": "Replacing Strings",
+            "width": 591,
+            "height": 349
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/vjworm/figure-05.webp",
+            "caption": "Figure 5. A snippet of the Deobfuscated VBS",
+            "alt": "A snippet of the Deobfuscated VBS",
+            "width": 1041,
+            "height": 802
+          }
+        ]
+      }
+    ]
+  },
+  "tgtoxic": {
+    "count": 11,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/tgtoxic/figure-01.webp",
+            "caption": "Figure 1. D-i-E Analysis on File Type",
+            "alt": "D-i-E Analysis on File Type",
+            "width": 471,
+            "height": 289
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/tgtoxic/figure-02.webp",
+            "caption": "Figure 2. Querying of OS’es",
+            "alt": "Querying of OS’es",
+            "width": 546,
+            "height": 747
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/tgtoxic/figure-03.webp",
+            "caption": "Figure 3. More Screenshots",
+            "alt": "More Screenshots",
+            "width": 420,
+            "height": 435
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/tgtoxic/figure-04.webp",
+            "caption": "Figure 4. Bigger List",
+            "alt": "Bigger List",
+            "width": 719,
+            "height": 815
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/tgtoxic/figure-05.webp",
+            "caption": "Figure 5. Another Example",
+            "alt": "Another Example",
+            "width": 1274,
+            "height": 201
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/tgtoxic/figure-06.webp",
+            "caption": "Figure 6. List of Appearances for “noUse”",
+            "alt": "List of Appearances for “noUse”",
+            "width": 945,
+            "height": 367
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/tgtoxic/figure-07.webp",
+            "caption": "Figure 7. Functions to Steal Social Media Credentials",
+            "alt": "Functions to Steal Social Media Credentials",
+            "width": 634,
+            "height": 567
+          },
+          {
+            "src": "/screenshots/tgtoxic/figure-08.webp",
+            "caption": "Figure 8. 32 Byte Array that loops.",
+            "alt": "32 Byte Array that loops.",
+            "width": 1251,
+            "height": 132
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "figures": [
+          {
+            "src": "/screenshots/tgtoxic/figure-09.webp",
+            "caption": "Figure 9. Usage of AES Encryption",
+            "alt": "Usage of AES Encryption",
+            "width": 755,
+            "height": 507
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "figures": [
+          {
+            "src": "/screenshots/tgtoxic/figure-10.webp",
+            "caption": "Figure 10. Image Stealing",
+            "alt": "Image Stealing",
+            "width": 607,
+            "height": 67
+          },
+          {
+            "src": "/screenshots/tgtoxic/figure-11.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from tgToxic",
+            "width": 707,
+            "height": 301
+          }
+        ]
+      }
+    ]
+  },
+  "princesslocker": {
+    "count": 15,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/princesslocker/figure-01.webp",
+            "caption": "Figure 1. Checking if File is Packed",
+            "alt": "Checking if File is Packed",
+            "width": 1157,
+            "height": 607
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/princesslocker/figure-02.webp",
+            "caption": "Figure 2. File Versions",
+            "alt": "File Versions",
+            "width": 927,
+            "height": 399
+          },
+          {
+            "src": "/screenshots/princesslocker/figure-03.webp",
+            "caption": "Figure 3. Example of Included Strings.",
+            "alt": "Example of Included Strings.",
+            "width": 1099,
+            "height": 436
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/princesslocker/figure-04.webp",
+            "caption": "Figure 4. Imports of the File",
+            "alt": "Imports of the File",
+            "width": 1409,
+            "height": 414
+          },
+          {
+            "src": "/screenshots/princesslocker/figure-05.webp",
+            "caption": "Figure 5. Breakpoints Set",
+            "alt": "Breakpoints Set",
+            "width": 852,
+            "height": 92
+          },
+          {
+            "src": "/screenshots/princesslocker/figure-06.webp",
+            "caption": "Figure 6. First VirtualAlloc Hit.",
+            "alt": "First VirtualAlloc Hit.",
+            "width": 1800,
+            "height": 758
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/princesslocker/figure-07.webp",
+            "caption": "Figure 6. Data Stored in Memory",
+            "alt": "Data Stored in Memory",
+            "width": 1800,
+            "height": 793
+          },
+          {
+            "src": "/screenshots/princesslocker/figure-08.webp",
+            "caption": "Figure 7. Section Headers in Allocated Memory",
+            "alt": "Section Headers in Allocated Memory",
+            "width": 524,
+            "height": 219
+          },
+          {
+            "src": "/screenshots/princesslocker/figure-09.webp",
+            "caption": "Figure 8. Example of Strings on Allocated Memory",
+            "alt": "Example of Strings on Allocated Memory",
+            "width": 1156,
+            "height": 242
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/princesslocker/figure-10.webp",
+            "caption": "Figure 9. Replacing corrupted MZ Header.",
+            "alt": "Replacing corrupted MZ Header.",
+            "width": 1800,
+            "height": 820
+          },
+          {
+            "src": "/screenshots/princesslocker/figure-11.webp",
+            "caption": "Figure 10. Section Headers on PE-Bear",
+            "alt": "Section Headers on PE-Bear",
+            "width": 1800,
+            "height": 874
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/princesslocker/figure-12.webp",
+            "caption": "Figure 11. Fixed Section Headers",
+            "alt": "Fixed Section Headers",
+            "width": 1645,
+            "height": 628
+          },
+          {
+            "src": "/screenshots/princesslocker/figure-13.webp",
+            "caption": "Figure 12. Realigning Section Headers",
+            "alt": "Realigning Section Headers",
+            "width": 892,
+            "height": 536
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/princesslocker/figure-14.webp",
+            "caption": "Figure 13. Packed Exports",
+            "alt": "Packed Exports",
+            "width": 1800,
+            "height": 630
+          },
+          {
+            "src": "/screenshots/princesslocker/figure-15.webp",
+            "caption": "Figure 14. Unpacked Exports",
+            "alt": "Unpacked Exports",
+            "width": 1800,
+            "height": 805
+          }
+        ]
+      }
+    ]
+  },
+  "lummac-rhadamanthys": {
+    "count": 26,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-01.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1800,
+            "height": 842
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-02.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 744,
+            "height": 504
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-03.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 487,
+            "height": 190
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": []
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-04.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1190,
+            "height": 300
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-05.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1146,
+            "height": 436
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-06.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1124,
+            "height": 263
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-07.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1058,
+            "height": 817
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-08.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 501,
+            "height": 395
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-09.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 647,
+            "height": 157
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-10.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1358,
+            "height": 267
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-11.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1369,
+            "height": 418
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-12.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1400,
+            "height": 415
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-13.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 664,
+            "height": 82
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-14.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 805,
+            "height": 178
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-15.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 545,
+            "height": 146
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-16.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1193,
+            "height": 565
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-17.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 641,
+            "height": 330
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-18.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1342,
+            "height": 786
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-19.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1445,
+            "height": 459
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-20.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 550,
+            "height": 232
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-21.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1466,
+            "height": 613
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-22.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1311,
+            "height": 610
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-23.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1509,
+            "height": 619
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-24.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1316,
+            "height": 573
+          },
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-25.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 1542,
+            "height": 615
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "figures": [
+          {
+            "src": "/screenshots/lummac-rhadamanthys/figure-26.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from LummaC + Rhadamanthys",
+            "width": 957,
+            "height": 613
+          }
+        ]
+      }
+    ]
+  },
+  "malicious-document": {
+    "count": 10,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/malicious-document/figure-01.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 814,
+            "height": 541
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/malicious-document/figure-02.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 579,
+            "height": 466
+          },
+          {
+            "src": "/screenshots/malicious-document/figure-03.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 815,
+            "height": 391
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/malicious-document/figure-04.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 655,
+            "height": 207
+          },
+          {
+            "src": "/screenshots/malicious-document/figure-05.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 731,
+            "height": 472
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/malicious-document/figure-06.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 531,
+            "height": 212
+          },
+          {
+            "src": "/screenshots/malicious-document/figure-07.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 716,
+            "height": 365
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/malicious-document/figure-08.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 805,
+            "height": 631
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/malicious-document/figure-09.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 692,
+            "height": 479
+          },
+          {
+            "src": "/screenshots/malicious-document/figure-10.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Malicious document",
+            "width": 587,
+            "height": 135
+          }
+        ]
+      }
+    ]
+  },
+  "darkcloud": {
+    "count": 17,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/darkcloud/figure-01.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 592,
+            "height": 206
+          },
+          {
+            "src": "/screenshots/darkcloud/figure-02.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 254,
+            "height": 93
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/darkcloud/figure-03.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 1538,
+            "height": 772
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/darkcloud/figure-04.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 784,
+            "height": 658
+          },
+          {
+            "src": "/screenshots/darkcloud/figure-05.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 1800,
+            "height": 233
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/darkcloud/figure-06.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 752,
+            "height": 437
+          },
+          {
+            "src": "/screenshots/darkcloud/figure-07.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 609,
+            "height": 92
+          },
+          {
+            "src": "/screenshots/darkcloud/figure-08.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 1100,
+            "height": 86
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/darkcloud/figure-09.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 1800,
+            "height": 746
+          },
+          {
+            "src": "/screenshots/darkcloud/figure-10.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 1681,
+            "height": 544
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/darkcloud/figure-11.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 722,
+            "height": 443
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/darkcloud/figure-12.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 1307,
+            "height": 849
+          },
+          {
+            "src": "/screenshots/darkcloud/figure-13.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 957,
+            "height": 155
+          },
+          {
+            "src": "/screenshots/darkcloud/figure-14.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 364,
+            "height": 76
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "figures": [
+          {
+            "src": "/screenshots/darkcloud/figure-15.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 718,
+            "height": 176
+          },
+          {
+            "src": "/screenshots/darkcloud/figure-16.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 608,
+            "height": 43
+          },
+          {
+            "src": "/screenshots/darkcloud/figure-17.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from DarkCloud",
+            "width": 607,
+            "height": 163
+          }
+        ]
+      }
+    ]
+  },
+  "purelogstealer": {
+    "count": 28,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-01.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1800,
+            "height": 785
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-02.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1800,
+            "height": 223
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-03.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1005,
+            "height": 616
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-04.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1039,
+            "height": 618
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-05.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1424,
+            "height": 684
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-06.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1291,
+            "height": 763
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-07.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 508,
+            "height": 420
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-08.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1036,
+            "height": 597
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-09.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1029,
+            "height": 104
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-10.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 918,
+            "height": 103
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-11.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 533,
+            "height": 83
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-12.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 850,
+            "height": 226
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-13.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1029,
+            "height": 408
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-14.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1362,
+            "height": 374
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-15.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1004,
+            "height": 396
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-16.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 589,
+            "height": 807
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-17.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 798,
+            "height": 222
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-18.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1306,
+            "height": 502
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-19.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 469,
+            "height": 110
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-20.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 705,
+            "height": 280
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-21.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 509,
+            "height": 175
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-22.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 809,
+            "height": 330
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-23.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1018,
+            "height": 526
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-24.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 936,
+            "height": 535
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-25.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 451,
+            "height": 217
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-26.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 878,
+            "height": 475
+          },
+          {
+            "src": "/screenshots/purelogstealer/figure-27.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 812,
+            "height": 313
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "figures": [
+          {
+            "src": "/screenshots/purelogstealer/figure-28.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from PurelogStealer",
+            "width": 1011,
+            "height": 521
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "figures": []
+      }
+    ]
+  },
+  "gen-trojan": {
+    "count": 14,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/gen-trojan/figure-01.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 736,
+            "height": 98
+          },
+          {
+            "src": "/screenshots/gen-trojan/figure-02.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 722,
+            "height": 450
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/gen-trojan/figure-03.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 1447,
+            "height": 562
+          },
+          {
+            "src": "/screenshots/gen-trojan/figure-04.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 884,
+            "height": 449
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/gen-trojan/figure-05.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 684,
+            "height": 59
+          },
+          {
+            "src": "/screenshots/gen-trojan/figure-06.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 853,
+            "height": 436
+          },
+          {
+            "src": "/screenshots/gen-trojan/figure-07.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 397,
+            "height": 148
+          },
+          {
+            "src": "/screenshots/gen-trojan/figure-08.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 460,
+            "height": 112
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/gen-trojan/figure-09.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 388,
+            "height": 445
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/gen-trojan/figure-10.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 617,
+            "height": 573
+          },
+          {
+            "src": "/screenshots/gen-trojan/figure-11.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 836,
+            "height": 72
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "figures": [
+          {
+            "src": "/screenshots/gen-trojan/figure-12.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 432,
+            "height": 519
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "figures": [
+          {
+            "src": "/screenshots/gen-trojan/figure-13.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 576,
+            "height": 566
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "figures": [
+          {
+            "src": "/screenshots/gen-trojan/figure-14.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Gen.Trojan",
+            "width": 733,
+            "height": 228
+          }
+        ]
+      }
+    ]
+  },
+  "onevent-evasion": {
+    "count": 4,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/onevent-evasion/figure-01.webp",
+            "caption": "Figure 1. Phishing Landing Page",
+            "alt": "Phishing Landing Page",
+            "width": 1559,
+            "height": 823
+          },
+          {
+            "src": "/screenshots/onevent-evasion/figure-02.webp",
+            "caption": "Figure 2. Evasion Source Function",
+            "alt": "Evasion Source Function",
+            "width": 619,
+            "height": 222
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/onevent-evasion/figure-03.webp",
+            "caption": "Figure 3. Array values based on index.",
+            "alt": "Array values based on index.",
+            "width": 537,
+            "height": 298
+          },
+          {
+            "src": "/screenshots/onevent-evasion/figure-04.webp",
+            "caption": "Figure 4. Evasion Based on Time",
+            "alt": "Evasion Based on Time",
+            "width": 1041,
+            "height": 227
+          }
+        ]
+      }
+    ]
+  },
+  "dropbox-phishers": {
+    "count": 6,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/dropbox-phishers/figure-01.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Dropbox phishers",
+            "width": 1264,
+            "height": 645
+          },
+          {
+            "src": "/screenshots/dropbox-phishers/figure-02.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Dropbox phishers",
+            "width": 1800,
+            "height": 690
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/dropbox-phishers/figure-03.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Dropbox phishers",
+            "width": 1656,
+            "height": 529
+          },
+          {
+            "src": "/screenshots/dropbox-phishers/figure-04.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Dropbox phishers",
+            "width": 567,
+            "height": 107
+          },
+          {
+            "src": "/screenshots/dropbox-phishers/figure-05.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Dropbox phishers",
+            "width": 1766,
+            "height": 509
+          },
+          {
+            "src": "/screenshots/dropbox-phishers/figure-06.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Dropbox phishers",
+            "width": 1190,
+            "height": 219
+          }
+        ]
+      }
+    ]
+  },
+  "agent-tesla-phish": {
+    "count": 7,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/agent-tesla-phish/figure-01.webp",
+            "caption": "Figure 1. Unused Variable Noise",
+            "alt": "Unused Variable Noise",
+            "width": 1638,
+            "height": 816
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/agent-tesla-phish/figure-02.webp",
+            "caption": "Figure 2. Dictionary",
+            "alt": "Dictionary",
+            "width": 559,
+            "height": 409
+          },
+          {
+            "src": "/screenshots/agent-tesla-phish/figure-03.webp",
+            "caption": "Figure 3. WScript.Shell",
+            "alt": "WScript.Shell",
+            "width": 1796,
+            "height": 781
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/agent-tesla-phish/figure-04.webp",
+            "caption": "Figure 4. Cyberchef Decoding",
+            "alt": "Cyberchef Decoding",
+            "width": 1533,
+            "height": 901
+          },
+          {
+            "src": "/screenshots/agent-tesla-phish/figure-05.webp",
+            "caption": "Figure 5. Concatenating the Strings Together",
+            "alt": "Concatenating the Strings Together",
+            "width": 1347,
+            "height": 674
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/agent-tesla-phish/figure-06.webp",
+            "caption": "Figure 6. Content of .txt File.",
+            "alt": "Content of .txt File.",
+            "width": 1018,
+            "height": 756
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "figures": [
+          {
+            "src": "/screenshots/agent-tesla-phish/figure-07.webp",
+            "caption": "Figure 7. Compiled txt File Decoded",
+            "alt": "Compiled txt File Decoded",
+            "width": 1526,
+            "height": 918
+          }
+        ]
+      }
+    ]
+  },
+  "tycoon2fa": {
+    "count": 6,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/tycoon2fa/figure-01.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Tycoon2FA",
+            "width": 1140,
+            "height": 632
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/tycoon2fa/figure-02.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Tycoon2FA",
+            "width": 987,
+            "height": 958
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": [
+          {
+            "src": "/screenshots/tycoon2fa/figure-03.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Tycoon2FA",
+            "width": 1800,
+            "height": 541
+          },
+          {
+            "src": "/screenshots/tycoon2fa/figure-04.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Tycoon2FA",
+            "width": 1261,
+            "height": 760
+          },
+          {
+            "src": "/screenshots/tycoon2fa/figure-05.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Tycoon2FA",
+            "width": 1785,
+            "height": 101
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "figures": [
+          {
+            "src": "/screenshots/tycoon2fa/figure-06.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from Tycoon2FA",
+            "width": 1800,
+            "height": 921
+          }
+        ]
+      }
+    ]
+  },
+  "filefix": {
+    "count": 3,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/filefix/figure-01.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from FileFix",
+            "width": 1651,
+            "height": 832
+          },
+          {
+            "src": "/screenshots/filefix/figure-02.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from FileFix",
+            "width": 1494,
+            "height": 795
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "figures": [
+          {
+            "src": "/screenshots/filefix/figure-03.webp",
+            "caption": "",
+            "alt": "Analysis screenshot from FileFix",
+            "width": 1715,
+            "height": 709
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "figures": []
+      },
+      {
+        "number": 4,
+        "figures": []
+      }
+    ]
+  }
+}
