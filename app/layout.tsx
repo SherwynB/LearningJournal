@@ -6,10 +6,10 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Learning Journal",
-  description: "My learning journal of random stuff: malware analysis, phishing, development exercises, security tools, extractors, YARA rules, and a local LLM project.",
+  description: "My learning journal containing malware analysis, phishing kits, tools, and LLM learnings.",
   openGraph: {
     title: "Learning Journal",
-    description: "Malware analysis, phishing, development exercises, security tools, extractors, YARA rules, and a local LLM project.",
+    description: "My learning journal containing malware analysis, phishing kits, tools, and LLM learnings.",
     type: "website",
   },
 };

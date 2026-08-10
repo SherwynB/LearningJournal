@@ -8,7 +8,7 @@ import { toolArticles } from "./data/tools";
 
 export const metadata: Metadata = {
   title: { absolute: "Learning Journal" },
-  description: "My learning journal of random stuff: malware analysis, phishing, development exercises, security tools, extractors, YARA rules, and a local LLM project.",
+  description: "My learning journal containing malware analysis, phishing kits, tools, and LLM learnings.",
 };
 
 type ResearchArticle = (typeof research)[number];
@@ -69,7 +69,7 @@ export default function Home() {
         <div className="home-lead-copy">
           <p className="kicker">SB / Learning Journal</p>
           <h1>Learning Journal</h1>
-          <p className="lead-deck">My learning journal of random stuff: malware analysis, phishing, development exercises, security tools, extractors, YARA rules, and a local LLM project.</p>
+          <p className="lead-deck">My learning journal containing malware analysis, phishing kits, tools, and LLM learnings.</p>
           <div className="lead-actions">
             <Link href="/research">Open the learning journal <span aria-hidden="true">→</span></Link>
             <Link href="/tools">See the tools</Link>

@@ -88,18 +88,23 @@ button, input, select { font: inherit; }
 .lead-actions a:hover { border-color: currentColor; }
 .lead-story { position: relative; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 34px 80px rgba(0, 0, 0, .32); }
 .lead-story::before { content: "FEATURED / " attr(data-feature-number); position: absolute; z-index: 2; top: 18px; left: -18px; padding: 9px 12px; background: var(--cyan); color: var(--ink); font: 800 10px/1 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .12em; }
-.lead-story-image { display: block; overflow: hidden; aspect-ratio: 8 / 5; border-bottom: 1px solid var(--line); animation: lead-story-enter .32s ease both; }
+.lead-story-panels { display: grid; }
+.lead-story-panel { grid-area: 1 / 1; min-width: 0; background: var(--surface); }
+.lead-story-panel-active { position: relative; z-index: 1; animation: lead-story-enter .72s cubic-bezier(.22, 1, .36, 1) both; }
+.lead-story-panel-outgoing { position: relative; z-index: 0; pointer-events: none; animation: lead-story-exit .72s cubic-bezier(.4, 0, .2, 1) both; }
+.lead-story-image { display: block; overflow: hidden; aspect-ratio: 8 / 5; border-bottom: 1px solid var(--line); }
 .lead-story-image > .research-cover { height: 100%; }
 .lead-story:hover .research-cover-source { transform: scale(1.012); filter: saturate(.94) brightness(1) contrast(1.08); }
 .lead-story:hover .research-cover-backdrop { transform: scale(1.07); }
-.lead-story-caption { display: grid; grid-template-columns: 150px 1fr; gap: 10px 24px; padding: 26px 28px 28px; animation: lead-story-enter .32s ease both; }
+.lead-story-caption { display: grid; grid-template-columns: 150px 1fr; gap: 10px 24px; padding: 26px 28px 28px; }
 .lead-story-meta { grid-row: 1 / span 2; display: flex; flex-direction: column; align-items: flex-start; gap: 15px; }
 .lead-story-meta > span { color: var(--amber); font: 700 10px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .12em; text-transform: uppercase; }
 .lead-story-meta button { border: 0; border-bottom: 1px solid var(--line-strong); padding: 0 0 4px; background: transparent; color: var(--muted); font: 700 9px/1.4 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
 .lead-story-meta button:hover { color: var(--cyan); border-color: var(--cyan); }
 .lead-story-caption h2 { margin: 0; font: 500 34px/1 "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
 .lead-story-caption p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
-@keyframes lead-story-enter { from { opacity: .35; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes lead-story-enter { from { opacity: 0; transform: translateY(7px) scale(.996); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes lead-story-exit { from { opacity: 1; transform: scale(1); } to { opacity: 0; transform: scale(1.004); } }
 
 .home-ledger { border-block: 1px solid var(--line); background: var(--ink-soft); }
 .home-ledger > div { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; color: var(--muted); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
