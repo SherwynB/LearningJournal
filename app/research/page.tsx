@@ -6,7 +6,7 @@ import research from "../data/research.json";
 
 export const metadata: Metadata = {
   title: "Learning Journal",
-  description: "Malware and phishing research, technical figures, and notes from local LLM experiments.",
+  description: "Malware, phishing, and threat-hunting research, technical figures, and notes from local LLM experiments.",
 };
 
 type ResearchArticle = (typeof research)[number];
@@ -22,6 +22,7 @@ export default function ResearchIndex() {
   const groups = [
     { id: "malware-analysis", title: "Malware analysis", note: "Windows loaders, .NET stealers, Android malware, ransomware, and document-borne chains.", entries: research.filter((article) => article.category === "Malware analysis") },
     { id: "phishing-analysis", title: "Phishing and delivery", note: "Phishing-kit logic, browser-side evasion, AiTM relays, and copied-command execution.", entries: research.filter((article) => article.category === "Phishing analysis") },
+    { id: "threat-hunting", title: "Threat hunting", note: "Infrastructure, response, certificate, and indicator pivots used to investigate candidate activity.", entries: research.filter((article) => article.category === "Threat hunting") },
   ];
 
   return (
@@ -29,8 +30,8 @@ export default function ResearchIndex() {
       <header className="directory-head research-directory-head shell">
         <span className="section-number">01 / Learning Journal</span>
         <h1>Learning journal</h1>
-        <p>Notes from malware and phishing analysis, along with projects where I am learning how local language models, speech, memory, and related components fit together.</p>
-        <div className="directory-count"><span>{research.length + 1} entries</span><span>{groups[0].entries.length} malware</span><span>{groups[1].entries.length} phishing</span><span>1 LLM</span></div>
+        <p>Notes from malware and phishing analysis, threat-hunting pivots, and projects where I am learning how local language models, speech, memory, and related components fit together.</p>
+        <div className="directory-count"><span>{research.length + 1} entries</span><span>{groups[0].entries.length} malware</span><span>{groups[1].entries.length} phishing</span><span>{groups[2].entries.length} hunting notes</span><span>1 LLM</span></div>
       </header>
 
       <div className="research-groups shell">

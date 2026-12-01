@@ -2637,5 +2637,754 @@
         "url": "https://www.kaspersky.com/blog/filefix-attack-windows-file-explorer/54752/"
       }
     ]
+  },
+  {
+    "title": "Cobalt Strike Redirectors",
+    "slug": "cobalt-strike-redirectors",
+    "coverImage": "/screenshots/cobalt-strike-redirectors/figure-01.png",
+    "scopeNote": "The result counts are investigative leads; they do not confirm that every matching host is operated by Cobalt Strike.",
+    "category": "Threat hunting",
+    "summary": "A port 443 header-hash pivot from a known node returns 143 results with an nginx filter and 83 after adding a Referrer-Policy filter.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Response from port 443 on the known node."
+          },
+          {
+            "type": "paragraph",
+            "text": "Adding server: nginx to the port 443 HTTP header-hash search returns 143 results."
+          },
+          {
+            "type": "code",
+            "text": "http.headers_hash:-2021216909 server: nginx"
+          },
+          {
+            "type": "paragraph",
+            "text": "Adding a Referrer-Policy filter reduces the result set to 83."
+          },
+          {
+            "type": "code",
+            "text": "http.headers_hash:-2021216909 server: nginx Referrer-Policy: no-referrer"
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/cobalt-strike-redirectors.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/Cobalt%20Strike%20Redirectors.pdf",
+    "context": "This note records a search pivot from a known node using its HTTP header hash and response headers.",
+    "contextSources": []
+  },
+  {
+    "title": "Tycoon2FA Obfuscation",
+    "slug": "tycoon2fa-obfuscation",
+    "coverImage": "/screenshots/tycoon2fa-obfuscation/figure-01.png",
+    "scopeNote": "The observations apply to the examples in this note; they do not establish that every Tycoon2FA page uses the same layers.",
+    "category": "Phishing analysis",
+    "summary": "This note documents a client-side obfuscation chain involving hex encoding, AES and Base64 data, atob, and JavaScript obfuscation, with a Python decryption example.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "Current obfuscation layers:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hex-encoded commands"
+          },
+          {
+            "type": "paragraph",
+            "text": "getCharCode()"
+          },
+          {
+            "type": "paragraph",
+            "text": "AES-encrypted Base64 data"
+          },
+          {
+            "type": "paragraph",
+            "text": "Atob call"
+          },
+          {
+            "type": "paragraph",
+            "text": "Javascript Obfuscator"
+          },
+          {
+            "type": "paragraph",
+            "text": "Example JavaScript on the phishing domain."
+          },
+          {
+            "type": "paragraph",
+            "text": "The Python decryption script requires the long string and key to be entered manually or supplied as user input."
+          },
+          {
+            "type": "code",
+            "text": "import base64\nfrom Crypto.Cipher import AES\nimport re\n\ndata_b64 = \"\"\nkey_b64 = \"\"\n\nkey = base64.b64decode(key_b64)\ndata = base64.b64decode(data_b64)\n\niv = data[:16]\nciphertext = data[16:]\n\ncipher = AES.new(key, AES.MODE_CBC, iv)\ndecrypted = cipher.decrypt(ciphertext)\npadding_len = decrypted[-1]\ndecrypted = decrypted[:-padding_len]\n\ndecoded_str = decrypted.decode('utf-8')\n\n//Output still has atob\nmatch = re.search(r'atob\\(\"([^\"]+)\"\\)', decoded_str)\nif match:\n    inner_b64 = match.group(1)\n    inner_decoded = base64.b64decode(inner_b64)\n    print(inner_decoded.decode('utf-8'))\nelse:\n    print(decoded_str)\n\n//final output is encoded by javascript obfuscator\n"
+          },
+          {
+            "type": "paragraph",
+            "text": "Example output after processing with JavaScript Obfuscator."
+          },
+          {
+            "type": "paragraph",
+            "text": "This can be deobfuscated with JavaScript Deobfuscator or JavaScript Obfuscator Deobfuscator."
+          },
+          {
+            "type": "paragraph",
+            "text": "https://deobfuscate.io/"
+          },
+          {
+            "type": "paragraph",
+            "text": "https://obf-io.deobfuscate.io/"
+          },
+          {
+            "type": "paragraph",
+            "text": "The code becomes easier to read."
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/tycoon2fa-obfuscation.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/PhishInternals/Tycoon2FA%202.pdf",
+    "context": "The document records obfuscation layers observed in JavaScript on a phishing domain and demonstrates decoding the captured values.",
+    "contextSources": [
+      {
+        "label": "obf-io.deobfuscate.io",
+        "url": "https://obf-io.deobfuscate.io/"
+      },
+      {
+        "label": "deobfuscate.io",
+        "url": "https://deobfuscate.io/"
+      }
+    ]
+  },
+  {
+    "title": "Ermac Hunting Note",
+    "slug": "ermac-hunting",
+    "coverImage": "/screenshots/ermac-hunting/figure-01.png",
+    "scopeNote": "A panel title and search result are leads for further review, not confirmation of a particular sample or operator.",
+    "category": "Threat hunting",
+    "summary": "This note records FOFA and Hunt.io pivots for a host displaying the title ERMAC 3.0 Panel.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Ermac"
+          },
+          {
+            "type": "paragraph",
+            "text": "https://en.fofa.info/result?qbase64=dGl0bGU9IkVSTUFDIDMuMCBQYW5lbCI%3D"
+          },
+          {
+            "type": "paragraph",
+            "text": "https://app.hunt.io/file-manager?host=https%3A%2F%2F141.164.62.236%3A443"
+          },
+          {
+            "type": "paragraph",
+            "text": "title=\"ERMAC 3.0 Panel\""
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/ermac-hunting.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/Ermac.pdf",
+    "context": "The source contains search links and a panel-title string used to investigate a possible Ermac-related host.",
+    "contextSources": [
+      {
+        "label": "en.fofa.info",
+        "url": "https://en.fofa.info/result?qbase64=dGl0bGU9IkVSTUFDIDMuMCBQYW5lbCI%3D"
+      },
+      {
+        "label": "app.hunt.io",
+        "url": "https://app.hunt.io/file-manager?host=https%3A%2F%2F141.164.62.236%3A443"
+      }
+    ]
+  },
+  {
+    "title": "EggStream Hunting Note",
+    "slug": "eggstream-hunting",
+    "coverImage": "/screenshots/eggstream-hunting/figure-01.png",
+    "scopeNote": "The note title says EggStream while its linked reference spells EggStreme; both spellings are retained as supplied.",
+    "category": "Threat hunting",
+    "summary": "This note preserves a Bitdefender reference and a SHA-256 fingerprint from an EggStreme fileless-attack article.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "https://www.bitdefender.com/en-us/blog/businessinsights/eggstreme-fileless-malware-cyberattack-apac"
+          },
+          {
+            "type": "paragraph",
+            "text": "Excerpt from the article above."
+          },
+          {
+            "type": "code",
+            "text": "\"fingerprint_sha256:05ec8c8262afa7c04795f32f3976124a9935b22114ad75531feffb9d48107dbe\""
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/eggstream-hunting.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/EggStream.pdf",
+    "context": "The source note contains an external reference and a fingerprint value copied from that article.",
+    "contextSources": [
+      {
+        "label": "www.bitdefender.com",
+        "url": "https://www.bitdefender.com/en-us/blog/businessinsights/eggstreme-fileless-malware-cyberattack-apac"
+      }
+    ]
+  },
+  {
+    "title": "Salty2FA Redirect Hunting",
+    "slug": "salty2fa-hunting",
+    "coverImage": "/screenshots/salty2fa-hunting/figure-01.png",
+    "scopeNote": "The author notes that similar redirect logic can occur in other redirectors, so the Salty2FA attribution may be uncertain.",
+    "category": "Threat hunting",
+    "summary": "This note pivots from a potential Salty2FA domain through Any.Run and Censys, using redirect behavior and the string chooseRandomLinkAndRedirect.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Related reading: https://any.run/cybersecurity-blog/salty2fa-technical-analysis/"
+          },
+          {
+            "type": "heading",
+            "text": "Example of a potential Salty2FA domain:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Any.Run link for the specific domain: https://intelligence.any.run/analysis/lookup#{%22query%22:%22domainName:%5C%22royalstarindustries.it.com%5C%22%22,%22dateRange%22:180}\n\n\nAny.Run search link via ThreatName\nhttps://intelligence.any.run/analysis/lookup#{%22query%22:%22threatName:%5C%22Salty2FA%5C%22%22,%22dateRange%22:180}\n\n\n\n\nPotential pivots in classic Censys Search. No fingerprints are available on Shodan or FOFA."
+          },
+          {
+            "type": "heading",
+            "text": "Two results:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Viewing the raw HTTP response can reveal the redirect logic and a potentially malicious phishing domain. In classic Censys, the search parameter is services.http.response.body; the new interface uses web.endpoints.http.body."
+          },
+          {
+            "type": "code",
+            "text": "    |    "
+          },
+          {
+            "type": "paragraph",
+            "text": "The response lists the malicious URL."
+          },
+          {
+            "type": "paragraph",
+            "text": "Testing this hypothesis in classic Censys, the query services.http.response.body:'*chooseRandomLinkAndRedirect*' returns some results."
+          },
+          {
+            "type": "paragraph",
+            "text": "Use the Report button in Censys to generate a search report https://search.censys.io/search/report?resource=hosts&q=services.http.response.body%3A%27*chooseRandomLinkAndRedirect*%27&virtual_hosts=INCLUDE&field=services.http.response.body&num_buckets=100"
+          },
+          {
+            "type": "paragraph",
+            "text": "The example below uses the new Censys platform, which I was redirected to. A potentially malicious phishing domain appears when the email parameter is not null."
+          },
+          {
+            "type": "paragraph",
+            "text": "It may be inaccurate to assume that all of these redirects are exclusive to Salty2FA. Other redirectors may use the same logic with a different phishlet. Salty2FA may also offer multiple phishlets as part of its service."
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/salty2fa-hunting.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/Salty2FA.pdf",
+    "context": "The document records domain searches, HTTP-response pivots, and observations about redirect behavior.",
+    "contextSources": [
+      {
+        "label": "intelligence.any.run",
+        "url": "https://intelligence.any.run/analysis/lookup#%7B%22query%22:%22threatName:%5C%22Salty2FA%5C%22%22,%22dateRange%22:180"
+      },
+      {
+        "label": "any.run",
+        "url": "https://any.run/cybersecurity-blog/salty2fa-technical-analysis/"
+      },
+      {
+        "label": "intelligence.any.run",
+        "url": "https://intelligence.any.run/analysis/lookup#%7B%22query%22:%22domainName:%5C%22royalstarindustries.it.com%5C%22%22,%22dateRange%22:180"
+      }
+    ]
+  },
+  {
+    "title": "URLScan Pivot from a File Indicator",
+    "slug": "urlscan-pivot-file-indicator",
+    "coverImage": "/screenshots/urlscan-pivot-file-indicator/figure-01.png",
+    "scopeNote": "The URL contains a redacted PII segment. The source cautions analysts to review matches before blocking associated hosts.",
+    "category": "Phishing analysis",
+    "summary": "This workflow pivots from a defanged phishing URL and landing-page content to find other sites serving the same file, with a warning about false positives.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "In this example, the malicious URL is: hxxps://incomestatementdocument[.]classical[.]it[.]com/[REDACTED base64 PII]. The latter part of the URL is redacted because it contains personally identifiable information encoded in Base64. Submit samples like this to URLScan in private or unlisted mode. CyberChef can decode the redacted portion, but this is unnecessary because it is likely to reveal only the recipient's email address."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phishing landing page."
+          },
+          {
+            "type": "paragraph",
+            "text": "Use the phishing page's content to search for other potential phishing sites."
+          },
+          {
+            "type": "paragraph",
+            "text": "Submit the URL to URLScan in private or unlisted mode, then pivot on its indicators to find other potentially malicious domains serving the same file."
+          },
+          {
+            "type": "paragraph",
+            "text": "The results include mostly malicious phishing sites serving the same content."
+          },
+          {
+            "type": "paragraph",
+            "text": "Example final result. Treat these matches cautiously: do not automatically block every host associated with the file, because a legitimate content-delivery network may have served it."
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/urlscan-pivot-file-indicator.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/PhishInternals/URLScan%20Pivot%20from%20File%20Indicator.pdf",
+    "context": "The note demonstrates using URLScan results and page content to search for related phishing sites.",
+    "contextSources": []
+  },
+  {
+    "title": "ReverseSSH Infrastructure Hunting",
+    "slug": "reversessh-hunting",
+    "coverImage": "/screenshots/reversessh-hunting/figure-01.png",
+    "scopeNote": "The author reports noise from Cloudflare certificate naming; matches require verification before attribution.",
+    "category": "Threat hunting",
+    "summary": "This FOFA investigation combines JARM, nginx response patterns, and certificate attributes to refine possible ReverseSSH infrastructure matches.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Searching for the known node on FOFA and reviewing its response and JARM value."
+          },
+          {
+            "type": "code",
+            "text": "jarm=\"3fd3fd20d3fd3fd00043d3fd3fd43d5ecfbe778b06e32b538bd51f24eb7398\" && port=\"3232\" && \"Server: nginx\" && \"HTTP/1.1 404 Not Found\nConnection: close\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Some results appear to be labeled on VirusTotal."
+          },
+          {
+            "type": "paragraph",
+            "text": "Repeating the query without the default port returns more results."
+          },
+          {
+            "type": "code",
+            "text": "jarm=\"3fd3fd20d3fd3fd00043d3fd3fd43d5ecfbe778b06e32b538bd51f24eb7398\" && \"Server: nginx\" && \"HTTP/1.1 404 Not Found\nConnection: close\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Changing the query to use the Cloudflare, Inc. string returns noise from CloudFlare, Inc. entries with a capital F."
+          },
+          {
+            "type": "code",
+            "text": "cert.subject.org=\"Cloudflare, Inc\" && cert.issuer.org=\"Cloudflare, Inc\" && \"HTTP/1.1 404 Not Found\nConnection: close\nContent-Length: 138\nContent-Type: text/html\" && title==\"404 Not Found\" && server==\"nginx\""
+          },
+          {
+            "type": "paragraph",
+            "text": "I added a filter to exclude the JARM value of the Cloudflare, Inc. certificate so the results focus on its self-signed certificate."
+          },
+          {
+            "type": "code",
+            "text": "cert.subject.org=\"Cloudflare, Inc\" && cert.issuer.org=\"Cloudflare, Inc\" && \"HTTP/1.1 404 Not Found\nConnection: close\nContent-Length: 138\nContent-Type: text/html\" && title==\"404 Not Found\" && server==\"nginx\" && jarm!=\"3fd3fd0003fd3fd21c42d42d000000bdfc58c9a46434368cf60aa440385763\""
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/reversessh-hunting.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/ReverseSSH.pdf",
+    "context": "The note iterates on a known node query and narrows results using response and certificate characteristics.",
+    "contextSources": []
+  },
+  {
+    "title": "APT34 Header-Hash Hunting",
+    "slug": "apt34-hunting",
+    "coverImage": "/screenshots/apt34-hunting/figure-01.png",
+    "scopeNote": "The supplied note records search metadata and does not independently confirm attribution.",
+    "category": "Threat hunting",
+    "summary": "This short note records an HTTP response, header hash, and Shodan query associated with an APT34 investigation.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Header Hash and HTTP response"
+          },
+          {
+            "type": "paragraph",
+            "text": "Shodan Query"
+          },
+          {
+            "type": "code",
+            "text": "http.headers_hash:1885526355 HTTP/1.1 200 OK Server: nginx/1.14.1 Date: GMT Content-Type: text/html; charset=UTF-8 Content-Length: 0 Connection: keep-alive X-Powered-By: PHP/7.2.24"
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/apt34-hunting.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/APT34.pdf",
+    "context": "The source consists of a response signature and a Shodan search pivot.",
+    "contextSources": []
+  },
+  {
+    "title": "BRC4 Hunting Follow-Up",
+    "slug": "brc4-hunting-follow-up",
+    "coverImage": "/screenshots/brc4-hunting-follow-up/figure-01.png",
+    "scopeNote": "The author describes the relationship to BRC4 as possible; the matches are not all confirmed as BRC4 infrastructure.",
+    "category": "Threat hunting",
+    "summary": "This follow-up combines FOFA and Shodan pivots with HTTP header, HTML, and JARM values to narrow possible BRC4-related hosts.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The known node does not appear on Shodan, so I checked FOFA instead."
+          },
+          {
+            "type": "paragraph",
+            "text": "The domain appears to be related to the BRC4 node."
+          },
+          {
+            "type": "paragraph",
+            "text": "I tried pivoting on the most recent IPs. Shodan returned no results, but FOFA returned matches."
+          },
+          {
+            "type": "code",
+            "text": "HTTP/1.1 200 OK Content-Length: 14 Content-Type: text/plain; charset=utf-8"
+          },
+          {
+            "type": "paragraph",
+            "text": "Shodan returned too many results, so I filtered them by the JARM associated with analyticsforyou[.]com on VirusTotal."
+          },
+          {
+            "type": "code",
+            "text": "ssl.jarm:40d1db40d0000001dc43d1db1db43d76e1f79b8645e08ae7fa8f07eb5e4202 HTTP/1.1 200 OK Content-Length: 14 Content-Type: text/plain; charset=utf-8"
+          },
+          {
+            "type": "paragraph",
+            "text": "The second result looks closer to the known BRC4 node, so I chose it for further investigation. I checked its HTTP header hash and HTML hash on port 443."
+          },
+          {
+            "type": "paragraph",
+            "text": "Each filter returns too many results on its own, but combining them returns 29. Keeping the SSL JARM filter leaves six results. The original set of 29 may still be related to BRC4."
+          },
+          {
+            "type": "code",
+            "text": "http.html_hash:182674321 http.headers_hash:144518609"
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/brc4.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/BRC4.pdf",
+    "context": "The note compares candidate nodes and records the result counts produced by combining the listed filters.",
+    "contextSources": []
+  },
+  {
+    "title": "Octopus Hunting Follow-Up",
+    "slug": "octopus-hunting-follow-up",
+    "coverImage": "/screenshots/octopus-hunting-follow-up/figure-01.png",
+    "scopeNote": "Similar headers and favicon values identify candidates; they do not by themselves verify attribution.",
+    "category": "Threat hunting",
+    "summary": "This follow-up pivots on a page title, HTTP response headers, and a favicon hash, then compares a C2demo result.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Pivoting on the page title and server response header."
+          },
+          {
+            "type": "code",
+            "text": "host.services.endpoints.http.body = \"<title>Under development</title><center><h1>Under development server</h1></center>\""
+          },
+          {
+            "type": "paragraph",
+            "text": "The query returns one result for a host running a service on port 8080."
+          },
+          {
+            "type": "paragraph",
+            "text": "I searched the IP in FOFA for more details, then used the response header to build a new query."
+          },
+          {
+            "type": "code",
+            "text": "\"HTTP/1.0 200 OK\nConnection: close\nContent-Length: 82\nContent-Type: text/html; charset=utf-8\" && \"Server: Microsoft-IIS/10.0\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Testing the URL in URLScan."
+          },
+          {
+            "type": "paragraph",
+            "text": "Searching by favicon hash returns several hosts with similar headers. A host labeled C2demo also has a similar response: Werkzeug/3.0.1 Python/3.8.10 nginx."
+          },
+          {
+            "type": "code",
+            "text": "hash:f557e21cfecde83d67b55a18d4b0fe56ea118c2014eaa9f8920a367157e81222"
+          },
+          {
+            "type": "paragraph",
+            "text": "Final query."
+          },
+          {
+            "type": "code",
+            "text": "\"HTTP/1.0 200 OK\nConnection: close\nContent-Length: 82\nContent-Type: text/html; charset=utf-8\" && \"Server: Microsoft-IIS/10.0\""
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/octopus.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/Octopus.pdf",
+    "context": "The note records searches across FOFA and URLScan and a final query based on the observed response.",
+    "contextSources": []
+  },
+  {
+    "title": "Deobfuscating PowerShell in ISE",
+    "slug": "deobfuscating-powershell-ise",
+    "coverImage": "/screenshots/deobfuscating-powershell-ise/figure-01.png",
+    "scopeNote": "The sample code is preserved as source material and was not executed during document preparation.",
+    "category": "Malware analysis",
+    "summary": "This note uses PowerShell ISE breakpoints and Write-Host to expose values in an obfuscated PowerShell sample, then shows a second unrelated example.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Obfuscated PowerShell."
+          },
+          {
+            "type": "paragraph",
+            "text": "Add Write-Host to display the deobfuscated variable. Red highlights indicate the breakpoints."
+          },
+          {
+            "type": "paragraph",
+            "text": "The deobfuscated content is shown below."
+          },
+          {
+            "type": "paragraph",
+            "text": "Example 2: unrelated sample."
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/deobfuscating-powershell-ise.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/MalRE/Deobfuscating%20with%20PS_ISE.pdf",
+    "context": "The source includes screenshots and code excerpts from a static analysis exercise.",
+    "contextSources": []
+  },
+  {
+    "title": "RedGuard Redirect Hunting",
+    "slug": "redguard-hunting",
+    "coverImage": "/screenshots/redguard-hunting/figure-01.png",
+    "scopeNote": "The redirect and certificate are search pivots; returned hosts need review before attribution.",
+    "category": "Threat hunting",
+    "summary": "This note follows a redirect and compares certificate and HTTP-response data to refine a RedGuard-related search.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "I started by following the redirect."
+          },
+          {
+            "type": "code",
+            "text": "Location: https://360[.]net"
+          },
+          {
+            "type": "paragraph",
+            "text": "I examined the self-signed certificate."
+          },
+          {
+            "type": "paragraph",
+            "text": "The certificate is also mentioned in the repository."
+          },
+          {
+            "type": "code",
+            "text": "ssl.cert.issuer.cn:\"*.aliyun.com\" Location: https://360.net"
+          },
+          {
+            "type": "paragraph",
+            "text": "I tried a new query using the HTTP response without the certificate."
+          },
+          {
+            "type": "code",
+            "text": "HTTP/1.1 307 Temporary Redirect Content-Type: text/html; charset=utf-8 Location: https://360.net Content-Length: 51"
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/redguard-hunting.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/RedGuard.pdf",
+    "context": "The source records a self-signed certificate pivot and a redirect to 360.net.",
+    "contextSources": []
+  },
+  {
+    "title": "Mythic C2 Hunting",
+    "slug": "mythic-c2-hunting",
+    "coverImage": "/screenshots/mythic-c2-hunting/figure-01.png",
+    "scopeNote": "The author describes the method as feasible for hunting; the searches do not confirm every returned host.",
+    "category": "Threat hunting",
+    "summary": "This note tests Mythic-related port and favicon pivots against two known nodes and builds a query from their port 80 and 443 responses.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "More recent reference: https://xbz0n.sh/blog/mythic-c2-early-bird-defender-evasion"
+          },
+          {
+            "type": "paragraph",
+            "text": "ssl:Mythic port:\"7443\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Searching by favicon hash."
+          },
+          {
+            "type": "paragraph",
+            "text": "Http.favicon.hash:-859291042"
+          },
+          {
+            "type": "paragraph",
+            "text": "The steps below may help identify Mythic servers that are configured correctly. \n\nI checked ports 80 and 443 on the known nodes 20.185.50[.]39 and 174.138.103[.]46."
+          },
+          {
+            "type": "paragraph",
+            "text": "Response on port 443"
+          },
+          {
+            "type": "paragraph",
+            "text": "Response on port 80"
+          },
+          {
+            "type": "paragraph",
+            "text": "Querying the responses from ports 80 and 443 on the known nodes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Final Query"
+          },
+          {
+            "type": "code",
+            "text": "HTTP/1.1 404 Not Found Cache-Control: max-age=0, no-cache Connection: keep-alive Content-Length: 0 Content-Type: application/javascript; charset=utf-8 Pragma: no-cache Server: NetDNA-cache/2.2"
+          },
+          {
+            "type": "heading",
+            "text": "Example result:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Server using the default Mythic port."
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/mythic-c2-hunting.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/Mythic%20C2s.pdf",
+    "context": "The source records response characteristics, a favicon hash, and a query for potential Mythic servers.",
+    "contextSources": []
+  },
+  {
+    "title": "SocGhoulish Hunting References",
+    "slug": "socghoulish-hunting",
+    "coverImage": "/screenshots/socghoulish-hunting/figure-01.png",
+    "scopeNote": "The queries are investigative pivots; search results alone do not establish attribution.",
+    "category": "Threat hunting",
+    "summary": "This note preserves a Silent Push reference and several FOFA pivots for investigating SocGhoulish-related infrastructure.",
+    "pageCount": 1,
+    "pages": [
+      {
+        "number": 1,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "https://www.silentpush.com/blog/socgholish/#Executive-Summary"
+          },
+          {
+            "type": "paragraph",
+            "text": "https://en.fofa.info/result?qbase64=YXBpZXhwbG9yZXJ6b25lLmNvbQ%3D%3D"
+          },
+          {
+            "type": "paragraph",
+            "text": "https://en.fofa.info/result?qbase64=YmxhY2tzYWx0eXMuY29t&page=6&page_size=10"
+          },
+          {
+            "type": "paragraph",
+            "text": "https://en.fofa.info/result?qbase64=Ym9keT0ia2h1dG1ocHgi"
+          },
+          {
+            "type": "paragraph",
+            "text": "https://en.fofa.info/result?qbase64=Z2l0b21lci5jb20%3D"
+          },
+          {
+            "type": "paragraph",
+            "text": "https://en.fofa.info/result?qbase64=Ym9keT0iZnVuY3Rpb24oZixiLG4seCxlKSI%3D"
+          }
+        ]
+      }
+    ],
+    "localPdf": "/source-pdfs/socghoulish-hunting.pdf",
+    "sourceUrl": "https://github.com/SherwynB/LearningJournalFiles/blob/main/Folder%20of%20Files/Archived%20Hunting%20Queries/SocGhoulish.pdf",
+    "context": "The source document consists of an external reference and FOFA query links.",
+    "contextSources": [
+      {
+        "label": "en.fofa.info",
+        "url": "https://en.fofa.info/result?qbase64=Z2l0b21lci5jb20%3D"
+      },
+      {
+        "label": "en.fofa.info",
+        "url": "https://en.fofa.info/result?qbase64=Ym9keT0ia2h1dG1ocHgi"
+      },
+      {
+        "label": "en.fofa.info",
+        "url": "https://en.fofa.info/result?qbase64=YmxhY2tzYWx0eXMuY29t&page=6&page_size=10"
+      },
+      {
+        "label": "www.silentpush.com",
+        "url": "https://www.silentpush.com/blog/socgholish/#Executive-Summary"
+      },
+      {
+        "label": "en.fofa.info",
+        "url": "https://en.fofa.info/result?qbase64=YXBpZXhwbG9yZXJ6b25lLmNvbQ%3D%3D"
+      }
+    ]
   }
 ]

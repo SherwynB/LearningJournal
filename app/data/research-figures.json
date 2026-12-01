@@ -2471,5 +2471,684 @@
         "figures": []
       }
     ]
+  },
+  "cobalt-strike-redirectors": {
+    "count": 4,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/cobalt-strike-redirectors/figure-01.png",
+            "caption": "",
+            "alt": "Cobalt Strike Redirectors figure 1",
+            "width": 1919,
+            "height": 420
+          },
+          {
+            "src": "/screenshots/cobalt-strike-redirectors/figure-02.png",
+            "caption": "",
+            "alt": "Cobalt Strike Redirectors figure 2",
+            "width": 638,
+            "height": 502
+          },
+          {
+            "src": "/screenshots/cobalt-strike-redirectors/figure-03.png",
+            "caption": "",
+            "alt": "Cobalt Strike Redirectors figure 3",
+            "width": 1874,
+            "height": 850
+          },
+          {
+            "src": "/screenshots/cobalt-strike-redirectors/figure-04.png",
+            "caption": "",
+            "alt": "Cobalt Strike Redirectors figure 4",
+            "width": 1551,
+            "height": 860
+          }
+        ]
+      }
+    ]
+  },
+  "tycoon2fa-obfuscation": {
+    "count": 3,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/tycoon2fa-obfuscation/figure-01.png",
+            "caption": "",
+            "alt": "Tycoon2FA Obfuscation figure 1",
+            "width": 1833,
+            "height": 608
+          },
+          {
+            "src": "/screenshots/tycoon2fa-obfuscation/figure-02.png",
+            "caption": "",
+            "alt": "Tycoon2FA Obfuscation figure 2",
+            "width": 1085,
+            "height": 349
+          },
+          {
+            "src": "/screenshots/tycoon2fa-obfuscation/figure-03.png",
+            "caption": "",
+            "alt": "Tycoon2FA Obfuscation figure 3",
+            "width": 1234,
+            "height": 616
+          }
+        ]
+      }
+    ]
+  },
+  "ermac-hunting": {
+    "count": 2,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/ermac-hunting/figure-01.png",
+            "caption": "",
+            "alt": "Ermac Hunting Note figure 1",
+            "width": 1919,
+            "height": 915
+          },
+          {
+            "src": "/screenshots/ermac-hunting/figure-02.png",
+            "caption": "",
+            "alt": "Ermac Hunting Note figure 2",
+            "width": 1906,
+            "height": 917
+          }
+        ]
+      }
+    ]
+  },
+  "eggstream-hunting": {
+    "count": 6,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/eggstream-hunting/figure-01.png",
+            "caption": "",
+            "alt": "EggStream Hunting Note figure 1",
+            "width": 870,
+            "height": 161
+          },
+          {
+            "src": "/screenshots/eggstream-hunting/figure-02.png",
+            "caption": "",
+            "alt": "EggStream Hunting Note figure 2",
+            "width": 754,
+            "height": 362
+          },
+          {
+            "src": "/screenshots/eggstream-hunting/figure-03.png",
+            "caption": "",
+            "alt": "EggStream Hunting Note figure 3",
+            "width": 477,
+            "height": 161
+          },
+          {
+            "src": "/screenshots/eggstream-hunting/figure-04.png",
+            "caption": "",
+            "alt": "EggStream Hunting Note figure 4",
+            "width": 1256,
+            "height": 387
+          },
+          {
+            "src": "/screenshots/eggstream-hunting/figure-05.png",
+            "caption": "",
+            "alt": "EggStream Hunting Note figure 5",
+            "width": 1769,
+            "height": 582
+          },
+          {
+            "src": "/screenshots/eggstream-hunting/figure-06.png",
+            "caption": "",
+            "alt": "EggStream Hunting Note figure 6",
+            "width": 1801,
+            "height": 929
+          }
+        ]
+      }
+    ]
+  },
+  "salty2fa-hunting": {
+    "count": 13,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-01.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 1",
+            "width": 1226,
+            "height": 241
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-02.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 2",
+            "width": 1256,
+            "height": 258
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-03.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 3",
+            "width": 1285,
+            "height": 837
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-04.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 4",
+            "width": 814,
+            "height": 413
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-05.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 5",
+            "width": 1280,
+            "height": 673
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-06.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 6",
+            "width": 1817,
+            "height": 724
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-07.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 7",
+            "width": 1142,
+            "height": 763
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-08.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 8",
+            "width": 836,
+            "height": 116
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-09.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 9",
+            "width": 1031,
+            "height": 655
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-10.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 10",
+            "width": 1108,
+            "height": 901
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-11.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 11",
+            "width": 1743,
+            "height": 546
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-12.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 12",
+            "width": 1072,
+            "height": 917
+          },
+          {
+            "src": "/screenshots/salty2fa-hunting/figure-13.png",
+            "caption": "",
+            "alt": "Salty2FA Redirect Hunting figure 13",
+            "width": 1196,
+            "height": 347
+          }
+        ]
+      }
+    ]
+  },
+  "urlscan-pivot-file-indicator": {
+    "count": 5,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/urlscan-pivot-file-indicator/figure-01.png",
+            "caption": "",
+            "alt": "URLScan Pivot from a File Indicator figure 1",
+            "width": 1130,
+            "height": 763
+          },
+          {
+            "src": "/screenshots/urlscan-pivot-file-indicator/figure-02.png",
+            "caption": "",
+            "alt": "URLScan Pivot from a File Indicator figure 2",
+            "width": 1142,
+            "height": 768
+          },
+          {
+            "src": "/screenshots/urlscan-pivot-file-indicator/figure-03.png",
+            "caption": "",
+            "alt": "URLScan Pivot from a File Indicator figure 3",
+            "width": 1172,
+            "height": 769
+          },
+          {
+            "src": "/screenshots/urlscan-pivot-file-indicator/figure-04.png",
+            "caption": "",
+            "alt": "URLScan Pivot from a File Indicator figure 4",
+            "width": 1306,
+            "height": 896
+          },
+          {
+            "src": "/screenshots/urlscan-pivot-file-indicator/figure-05.png",
+            "caption": "",
+            "alt": "URLScan Pivot from a File Indicator figure 5",
+            "width": 1205,
+            "height": 773
+          }
+        ]
+      }
+    ]
+  },
+  "reversessh-hunting": {
+    "count": 7,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/reversessh-hunting/figure-01.png",
+            "caption": "",
+            "alt": "ReverseSSH Infrastructure Hunting figure 1",
+            "width": 1772,
+            "height": 896
+          },
+          {
+            "src": "/screenshots/reversessh-hunting/figure-02.png",
+            "caption": "",
+            "alt": "ReverseSSH Infrastructure Hunting figure 2",
+            "width": 1849,
+            "height": 893
+          },
+          {
+            "src": "/screenshots/reversessh-hunting/figure-03.png",
+            "caption": "",
+            "alt": "ReverseSSH Infrastructure Hunting figure 3",
+            "width": 364,
+            "height": 231
+          },
+          {
+            "src": "/screenshots/reversessh-hunting/figure-04.png",
+            "caption": "",
+            "alt": "ReverseSSH Infrastructure Hunting figure 4",
+            "width": 1806,
+            "height": 907
+          },
+          {
+            "src": "/screenshots/reversessh-hunting/figure-05.png",
+            "caption": "",
+            "alt": "ReverseSSH Infrastructure Hunting figure 5",
+            "width": 466,
+            "height": 455
+          },
+          {
+            "src": "/screenshots/reversessh-hunting/figure-06.png",
+            "caption": "",
+            "alt": "ReverseSSH Infrastructure Hunting figure 6",
+            "width": 592,
+            "height": 212
+          },
+          {
+            "src": "/screenshots/reversessh-hunting/figure-07.png",
+            "caption": "",
+            "alt": "ReverseSSH Infrastructure Hunting figure 7",
+            "width": 1785,
+            "height": 887
+          }
+        ]
+      }
+    ]
+  },
+  "apt34-hunting": {
+    "count": 3,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/apt34-hunting/figure-01.png",
+            "caption": "",
+            "alt": "APT34 Header-Hash Hunting figure 1",
+            "width": 584,
+            "height": 571
+          },
+          {
+            "src": "/screenshots/apt34-hunting/figure-02.png",
+            "caption": "",
+            "alt": "APT34 Header-Hash Hunting figure 2",
+            "width": 1272,
+            "height": 344
+          },
+          {
+            "src": "/screenshots/apt34-hunting/figure-03.png",
+            "caption": "",
+            "alt": "APT34 Header-Hash Hunting figure 3",
+            "width": 1878,
+            "height": 903
+          }
+        ]
+      }
+    ]
+  },
+  "brc4-hunting-follow-up": {
+    "count": 8,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/brc4-hunting-follow-up/figure-01.png",
+            "caption": "",
+            "alt": "BRC4 Hunting Follow-Up figure 1",
+            "width": 1589,
+            "height": 548
+          },
+          {
+            "src": "/screenshots/brc4-hunting-follow-up/figure-02.png",
+            "caption": "",
+            "alt": "BRC4 Hunting Follow-Up figure 2",
+            "width": 727,
+            "height": 511
+          },
+          {
+            "src": "/screenshots/brc4-hunting-follow-up/figure-03.png",
+            "caption": "",
+            "alt": "BRC4 Hunting Follow-Up figure 3",
+            "width": 770,
+            "height": 135
+          },
+          {
+            "src": "/screenshots/brc4-hunting-follow-up/figure-04.png",
+            "caption": "",
+            "alt": "BRC4 Hunting Follow-Up figure 4",
+            "width": 1652,
+            "height": 817
+          },
+          {
+            "src": "/screenshots/brc4-hunting-follow-up/figure-05.png",
+            "caption": "",
+            "alt": "BRC4 Hunting Follow-Up figure 5",
+            "width": 688,
+            "height": 562
+          },
+          {
+            "src": "/screenshots/brc4-hunting-follow-up/figure-06.png",
+            "caption": "",
+            "alt": "BRC4 Hunting Follow-Up figure 6",
+            "width": 1402,
+            "height": 749
+          },
+          {
+            "src": "/screenshots/brc4-hunting-follow-up/figure-07.png",
+            "caption": "",
+            "alt": "BRC4 Hunting Follow-Up figure 7",
+            "width": 542,
+            "height": 416
+          },
+          {
+            "src": "/screenshots/brc4-hunting-follow-up/figure-08.png",
+            "caption": "",
+            "alt": "BRC4 Hunting Follow-Up figure 8",
+            "width": 1400,
+            "height": 853
+          }
+        ]
+      }
+    ]
+  },
+  "octopus-hunting-follow-up": {
+    "count": 6,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/octopus-hunting-follow-up/figure-01.png",
+            "caption": "",
+            "alt": "Octopus Hunting Follow-Up figure 1",
+            "width": 949,
+            "height": 352
+          },
+          {
+            "src": "/screenshots/octopus-hunting-follow-up/figure-02.png",
+            "caption": "",
+            "alt": "Octopus Hunting Follow-Up figure 2",
+            "width": 748,
+            "height": 136
+          },
+          {
+            "src": "/screenshots/octopus-hunting-follow-up/figure-03.png",
+            "caption": "",
+            "alt": "Octopus Hunting Follow-Up figure 3",
+            "width": 1230,
+            "height": 657
+          },
+          {
+            "src": "/screenshots/octopus-hunting-follow-up/figure-04.png",
+            "caption": "",
+            "alt": "Octopus Hunting Follow-Up figure 4",
+            "width": 1101,
+            "height": 684
+          },
+          {
+            "src": "/screenshots/octopus-hunting-follow-up/figure-05.png",
+            "caption": "",
+            "alt": "Octopus Hunting Follow-Up figure 5",
+            "width": 1202,
+            "height": 757
+          },
+          {
+            "src": "/screenshots/octopus-hunting-follow-up/figure-06.png",
+            "caption": "",
+            "alt": "Octopus Hunting Follow-Up figure 6",
+            "width": 1213,
+            "height": 903
+          }
+        ]
+      }
+    ]
+  },
+  "deobfuscating-powershell-ise": {
+    "count": 3,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/deobfuscating-powershell-ise/figure-01.png",
+            "caption": "",
+            "alt": "Deobfuscating PowerShell in ISE figure 1",
+            "width": 745,
+            "height": 447
+          },
+          {
+            "src": "/screenshots/deobfuscating-powershell-ise/figure-02.png",
+            "caption": "",
+            "alt": "Deobfuscating PowerShell in ISE figure 2",
+            "width": 965,
+            "height": 254
+          },
+          {
+            "src": "/screenshots/deobfuscating-powershell-ise/figure-03.png",
+            "caption": "",
+            "alt": "Deobfuscating PowerShell in ISE figure 3",
+            "width": 1128,
+            "height": 613
+          }
+        ]
+      }
+    ]
+  },
+  "redguard-hunting": {
+    "count": 6,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/redguard-hunting/figure-01.png",
+            "caption": "",
+            "alt": "RedGuard Redirect Hunting figure 1",
+            "width": 943,
+            "height": 358
+          },
+          {
+            "src": "/screenshots/redguard-hunting/figure-02.png",
+            "caption": "",
+            "alt": "RedGuard Redirect Hunting figure 2",
+            "width": 872,
+            "height": 372
+          },
+          {
+            "src": "/screenshots/redguard-hunting/figure-03.png",
+            "caption": "",
+            "alt": "RedGuard Redirect Hunting figure 3",
+            "width": 488,
+            "height": 246
+          },
+          {
+            "src": "/screenshots/redguard-hunting/figure-04.png",
+            "caption": "",
+            "alt": "RedGuard Redirect Hunting figure 4",
+            "width": 966,
+            "height": 239
+          },
+          {
+            "src": "/screenshots/redguard-hunting/figure-05.png",
+            "caption": "",
+            "alt": "RedGuard Redirect Hunting figure 5",
+            "width": 1587,
+            "height": 877
+          },
+          {
+            "src": "/screenshots/redguard-hunting/figure-06.png",
+            "caption": "",
+            "alt": "RedGuard Redirect Hunting figure 6",
+            "width": 1879,
+            "height": 858
+          }
+        ]
+      }
+    ]
+  },
+  "mythic-c2-hunting": {
+    "count": 10,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-01.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 1",
+            "width": 1889,
+            "height": 911
+          },
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-02.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 2",
+            "width": 1125,
+            "height": 666
+          },
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-03.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 3",
+            "width": 1890,
+            "height": 904
+          },
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-04.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 4",
+            "width": 1330,
+            "height": 257
+          },
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-05.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 5",
+            "width": 434,
+            "height": 251
+          },
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-06.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 6",
+            "width": 1389,
+            "height": 302
+          },
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-07.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 7",
+            "width": 532,
+            "height": 400
+          },
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-08.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 8",
+            "width": 1274,
+            "height": 290
+          },
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-09.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 9",
+            "width": 1857,
+            "height": 812
+          },
+          {
+            "src": "/screenshots/mythic-c2-hunting/figure-10.png",
+            "caption": "",
+            "alt": "Mythic C2 Hunting figure 10",
+            "width": 1563,
+            "height": 265
+          }
+        ]
+      }
+    ]
+  },
+  "socghoulish-hunting": {
+    "count": 1,
+    "pages": [
+      {
+        "number": 1,
+        "figures": [
+          {
+            "src": "/screenshots/socghoulish-hunting/figure-01.png",
+            "caption": "",
+            "alt": "SocGhoulish Hunting References figure 1",
+            "width": 1920,
+            "height": 268
+          }
+        ]
+      }
+    ]
   }
 }
