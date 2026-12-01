@@ -16,7 +16,7 @@ export default function ProjectsPage() {
       <header className="directory-head shell">
         <span className="section-number">03 / Everything</span>
         <h1>Project index</h1>
-        <p>All {projectCount} journal entries, exercises, rules, extractors, and tools. Search by title or narrow the index by category and format.</p>
+
         <div className="directory-count"><span>{projectCount} projects</span><span>{categoryCount} categories</span></div>
       </header>
       <ProjectExplorer />
